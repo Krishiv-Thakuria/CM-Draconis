@@ -1,0 +1,22 @@
+CM DRACONIS  /  TIC 199574208
+Krishiv Thakuria, UC Berkeley student
+
+See CM-Draconis-review.pdf for the candidate signal and the missed visit.
+The analysis used AI assistance. Planetary origin and priority are unverified.
+From the extracted directory run this offline with Python 3, NumPy and SciPy.
+
+    python cmreview.py
+    python cmrevieworbit.py
+
+Expected Sector 56 losses are 1275 and 1010 ppm. In Sector 26 both parts
+give negative gains in all six models with no flare mask.
+To verify against the original files, install Astropy and run
+
+    python cmreview.py --archive
+
+Methods, optional replays and source links
+https://github.com/Krishiv-Thakuria/wonder/blob/main/discover-a-previously-unknown-exoplanet-by-searching-nasa-s/CMREVIEW.md
+
+Optional replays download data and overwrite output CSVs. Use a working copy.
+Data from NASA TESS via MAST. Flare comparison uses Seli et al. (2024),
+Zenodo 14179313. Light curve times use BTJD.
