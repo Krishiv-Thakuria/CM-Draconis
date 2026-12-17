@@ -31,6 +31,10 @@ A [catalog of stellar flares][flares] gives us a possible explanation for the la
 
 Removing 40 minutes on either side changes the answer for the later crossing, but leaves only six to eight measurements where the predicted dip was strongest. **The earlier, hours-long crossing remains unexplained.** No cataloged flare peaks in that window. The six fits share observations and are variations of the same test.
 
+## Could the nearby white dwarf be responsible?
+
+We [checked the earlier TEP survey, screened for flares and separated the light of nearby stars](analysis/checks/README.md). Four complete pairs survived the spike and coverage checks. In three, the strongest paired dimming at the red dwarfs fell on the predicted date. In Sector 84 the white dwarf ranked first instead. Stellar activity remains a possible explanation.
+
 ## What would settle it?
 
 An observation from another telescope covering both predicted crossings would be especially useful. A reviewer could also test whether starspots or other activity on these rapidly orbiting stars reproduce the timing. The [full investigation][review] includes alternative explanations, timing controls and a [correction to the original direction labels][correction]. We have no reliable probability that this is a planet.
